@@ -374,6 +374,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--lime); outline-
 .member-profile:nth-child(even) .member-profile__visual { order: 2; }
 .member-profile__visual { position: relative; min-height: 610px; overflow: hidden; background: var(--sky); }
 .member-profile__visual img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.86) contrast(1.02); transition: transform 350ms ease; }
+img[src$="/youjin-kim.jpg"], img[src$="/junbo-koh.png"] { object-position: center top; }
+img[src$="/junbo-koh.png"] { object-fit: contain; background: #fff; }
 .member-profile:hover .member-profile__visual img { transform: scale(1.015); }
 .member-profile__initials { display: grid; width: 100%; height: 100%; min-height: inherit; place-items: center; color: var(--blue); font-family: var(--font-display); font-size: 120px; letter-spacing: -.04em; }
 .member-profile__visual > span { position: absolute; right: 24px; bottom: 20px; color: #fff; font-family: var(--font-display); font-size: 52px; font-weight: 700; letter-spacing: -.06em; text-shadow: 0 2px 20px rgba(0,0,0,.25); }

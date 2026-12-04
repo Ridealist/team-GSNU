@@ -69,7 +69,7 @@ export const members: Member[] = [
   {
     slug: "junbo-koh",
     displayName: "Junbo Koh",
-    image: "junbo-koh.jpg",
+    image: "junbo-koh.png",
     imageAlt: "Portrait of Junbo Koh",
     role: { ko: "연구원", en: "Researcher" },
     groups: ["developer", "nlp"],
