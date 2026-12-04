@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">TBLT-Agent</title>
+  <desc id="description">Real-Time Voice AI for Collaborative Language Learning. An SLA and NLP research project.</desc>
+  <defs>
+    <linearGradient id="voice" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#315cff"/>
+      <stop offset="1" stop-color="#338cf5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#fff"/>
+  <path d="M1200 0H1080C874 0 704 154 704 350c0 112 43 207 115 280h381Z" fill="#f1f5ff"/>
+  <path d="M1200 100c-209 0-378 169-378 378 0 54 11 105 31 152" fill="none" stroke="#e1e9fc" stroke-width="2"/>
+
+  <g transform="translate(72 70)">
+    <rect width="48" height="48" rx="12" fill="#315cff"/>
+    <path d="m13.5 16.5 10.5 15 10.5-15" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="13.5" cy="15" r="5.25" fill="#fff"/>
+    <circle cx="34.5" cy="15" r="5.25" fill="#fff"/>
+    <circle cx="24" cy="33" r="6.75" fill="#d8ff52"/>
+    <path d="M21.4 33h5.2" stroke="#121b2d" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="138" y="100" fill="#526078" font-size="17" font-weight="700" letter-spacing="2">SLA × NLP RESEARCH</text>
+    <text x="68" y="264" fill="#121b2d" font-size="86" font-weight="700" letter-spacing="-4">TBLT<tspan fill="#315cff">-Agent</tspan></text>
+    <text x="74" y="330" fill="#526078" font-size="30" letter-spacing="-.4">Real-Time Voice AI for</text>
+    <text x="74" y="373" fill="#526078" font-size="30" letter-spacing="-.4">Collaborative Language Learning</text>
+    <rect x="74" y="422" width="58" height="5" rx="2.5" fill="#315cff"/>
+    <text x="74" y="553" fill="#758095" font-size="17">ridealist.github.io/team-GSNU</text>
+  </g>
+
+  <g>
+    <path d="M798 155h230a28 28 0 0 1 28 28v107a28 28 0 0 1-28 28H838l-40 32v-32a28 28 0 0 1-28-28V183a28 28 0 0 1 28-28Z" fill="#fff" stroke="#c5d4ff" stroke-width="2"/>
+    <g fill="#315cff">
+      <circle cx="846" cy="236" r="10"/>
+      <circle cx="885" cy="236" r="10"/>
+      <circle cx="924" cy="236" r="10"/>
+    </g>
+    <path d="M866 287h228a28 28 0 0 1 28 28v109a28 28 0 0 1-28 28h-5v32l-42-32H866a28 28 0 0 1-28-28V315a28 28 0 0 1 28-28Z" fill="url(#voice)"/>
+    <g stroke="#fff" stroke-width="8" stroke-linecap="round">
+      <path d="M884 360v20M908 345v50M932 354v32M956 330v80M980 340v60M1004 320v100M1028 346v48M1052 355v30M1076 361v18"/>
+    </g>
+  </g>
+</svg>
