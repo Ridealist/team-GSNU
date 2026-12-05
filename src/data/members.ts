@@ -55,7 +55,7 @@ export const members: Member[] = [
     role: { ko: "연구원", en: "Researcher" },
     groups: ["sla"],
     affiliation: "Ph.D. Student · Applied Linguistics & ESL · Georgia State University",
-    position: "Ph.D. Student",
+    position: "Ph.D. Student in Applied Linguistics",
     organization: "Georgia State University",
     biography: [
       "Sak Lee is a Ph.D. student in Applied Linguistics at Georgia State University. His work connects instructed second language acquisition and task-based language teaching with emerging technologies for language learning.",
