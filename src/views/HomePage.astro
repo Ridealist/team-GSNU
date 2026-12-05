@@ -391,7 +391,7 @@ const tagTone: Record<string, string> = { "In Classroom": "green", "In Developme
             <li>
               <strong>{item.title}</strong>
               <br />{item.authors}
-              <br /><em>{item.venue}</em>, ({item.status}){item.indexing && ` [${item.indexing}]`}
+              <br />{item.venueType === "journal" ? <>Target Journal: <em>{item.venue}</em></> : item.venue}, ({item.status}){item.indexing && ` [${item.indexing}]`}
               {item.link && <> (<a href={item.link} target="_blank" rel="noopener noreferrer">Link</a>)</>}
             </li>
           ))}

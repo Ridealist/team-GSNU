@@ -23,7 +23,7 @@ Astro가 출력하는 로컬 주소를 브라우저에서 여세요.
 ```bash
 npm run check
 npm run build
-node --test tests/root-preview.test.mjs
+node --test tests/*.test.mjs
 npm run preview
 ```
 
