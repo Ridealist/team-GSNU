@@ -4,8 +4,8 @@ import TeamGroups from "../components/TeamGroups.astro";
 import { publications } from "../data/publications";
 import type { Locale } from "../i18n/config";
 
-interface Props { locale: Locale }
-const { locale } = Astro.props;
+interface Props { locale: Locale; redirectTo?: string }
+const { locale, redirectTo } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const systemUrl = "https://tblt-agent.net/";
 
@@ -259,7 +259,7 @@ const institutions = [
 const tagTone: Record<string, string> = { "In Classroom": "green", "In Development": "blue", "Research Prototype": "purple" };
 ---
 
-<BaseLayout locale={locale} title={copy.title} description={copy.description}>
+<BaseLayout locale={locale} title={copy.title} description={copy.description} redirectTo={redirectTo}>
   <div class="rp">
     <section class="rp-hero" id="overview">
       <div class="rp-container">

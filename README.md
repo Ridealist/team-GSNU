@@ -23,6 +23,7 @@ Astro가 출력하는 로컬 주소를 브라우저에서 여세요.
 ```bash
 npm run check
 npm run build
+node --test tests/root-preview.test.mjs
 npm run preview
 ```
 
@@ -38,7 +39,7 @@ npm run preview
 - Korean routes: `src/pages/ko/`
 - English routes: `src/pages/en/`
 
-The default route redirects to `/en/`. Korean pages use `/ko/`, and the former unprefixed internal routes redirect to their English equivalents. The Contact page is archived in `src/archive/contact.astro` and is not published.
+The default route includes the English homepage's social preview metadata and redirects to `/en/`. Its HTML is rendered by `src/pages/index.astro` so link previews can read the project title and image before following the redirect. Korean pages use `/ko/`, and the former unprefixed internal routes redirect to their English equivalents. The Contact page is archived in `src/archive/contact.astro` and is not published.
 
 연구 내용의 기준 문서는 `docs/연구계획서_초안.docx.pdf`입니다.
 

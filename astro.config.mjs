@@ -17,7 +17,6 @@ export default defineConfig({
   base,
   site,
   redirects: {
-    "/": `${redirectBase}/en/`,
     "/members": `${redirectBase}/en/members/`,
     "/system": `${redirectBase}/en/#get-started`,
     "/en/system": `${redirectBase}/en/#get-started`,
@@ -29,7 +28,7 @@ export default defineConfig({
     defaultLocale: "en",
     routing: {
       prefixDefaultLocale: true,
-      redirectToDefaultLocale: true,
+      redirectToDefaultLocale: false,
     },
   },
 });

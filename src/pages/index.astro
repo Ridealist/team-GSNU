@@ -1,0 +1,7 @@
+---
+import HomePage from "../views/HomePage.astro";
+import { localizedPath } from "../i18n/utils";
+
+const redirectTo = localizedPath("en", "", import.meta.env.BASE_URL);
+---
+<HomePage locale="en" redirectTo={redirectTo} />

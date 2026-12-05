@@ -11,12 +11,13 @@ interface Props {
   title: string;
   description: string;
   overlayHeader?: boolean;
+  redirectTo?: string;
 }
 
-const { locale, title, description, overlayHeader = false } = Astro.props;
+const { locale, title, description, overlayHeader = false, redirectTo } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const route = routeFromPath(Astro.url.pathname, base);
-const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefined;
+const canonical = Astro.site ? new URL(redirectTo ?? Astro.url.pathname, Astro.site) : undefined;
 const alternateUrls = Astro.site
   ? {
       ko: new URL(localizedPath("ko", route, base), Astro.site),
@@ -53,6 +54,7 @@ const socialImageAlt = "TBLT-Agent: Real-Time Voice AI for Collaborative Languag
     {alternateUrls && <link rel="alternate" hreflang="en" href={alternateUrls.en} />}
     {alternateUrls && <link rel="alternate" hreflang="x-default" href={alternateUrls.en} />}
     <title>{title}</title>
+    {redirectTo && <meta http-equiv="refresh" content={`0;url=${redirectTo}`} />}
   </head>
   <body>
     <a class="skip-link" href="#main-content">{ui[locale].skipToContent}</a>
