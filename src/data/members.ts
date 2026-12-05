@@ -87,8 +87,8 @@ export const members: Member[] = [
       "He is particularly interested in how AI systems can foster learner agency so that students can make their own learning paths and take ownership of their lives, engaging AI as a collaborative partner rather than depending on it.",
     ],
     researchInterests: ["Human-Centered AIED", "Human-AI Interaction", "Learning Sciences", "Educational Technology"],
-    profileUrl: "https://www.linkedin.com/in/junbokoh92/",
-    profileLabel: "LinkedIn",
+    profileUrl: "https://ridealist.github.io/",
+    profileLabel: "Personal Blog",
     scholarUrl: "https://scholar.google.com/citations?user=2hDR1lgAAAAJ&hl=en&oi=ao",
   },
   {
@@ -126,6 +126,8 @@ export const members: Member[] = [
       "Seongyeub Chu holds a B.A. and M.A. in English Education from Cheongju National University of Education and a Ph.D. from the Graduate School of Data Science at KAIST, and is set to join the National AI Research Center (NAIS) as a researcher.",
     ],
     researchInterests: ["Large Language Models", "Education", "Educational Data Mining"],
+    profileUrl: "https://www.linkedin.com/in/seong-yeub-chu-538718178/",
+    profileLabel: "LinkedIn",
     scholarUrl: "https://scholar.google.com/citations?user=IQ99e9cAAAAJ&hl=en&oi=ao",
   },
   {
